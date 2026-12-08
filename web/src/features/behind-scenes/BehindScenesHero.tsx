@@ -1,31 +1,31 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "motion/react";
 
 export default function BehindScenesHero() {
   return (
     <motion.section
-      initial={{ opacity: 0, y: -16 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
+      initial={{ opacity: 0, y: 16 }}
+      animate={{ opacity: 1, y: 0 }}
       transition={{
-        duration: 0.5,
-        delay: 0.5,
+        duration: 0.6,
+        delay: 0.2,
         ease: "easeOut",
       }}
-      className="mx-auto grid items-start gap-5 border-b border-border pb-9 sm:gap-8 sm:pb-12 md:grid-cols-[1.2fr_.8fr] md:gap-12"
+      className="mx-auto grid items-center gap-5 border-b border-border pb-9 sm:gap-8 sm:pb-12 md:grid-cols-[1.2fr_.8fr] md:gap-12"
     >
-      <div className="relative aspect-[1.55] overflow-hidden rounded-xl border border-border bg-card">
-        <Image
-          src="/hero-bg.png"
-          alt="Behind the camera on the film set"
-          fill
-          priority
-          sizes="(max-width: 768px) 100vw, 60vw"
-          className="object-cover"
-        />
+      <div className="relative aspect-[1.55] w-full overflow-hidden rounded-xl border border-border bg-black shadow-sm">
+        <video
+          controls
+          preload="metadata"
+          playsInline
+          className="absolute inset-0 h-full w-full object-cover"
+          poster="/bts-2.jpeg"
+        >
+          <source src="/bts-video.mp4" type="video/mp4" />
+        </video>
       </div>
+
       <div className="max-w-md pt-1 md:pt-2">
         <h2 className="max-w-xs font-serif text-3xl uppercase leading-[.95] sm:text-4xl">
           Behind the camera

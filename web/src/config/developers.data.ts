@@ -1,12 +1,12 @@
 export const DEVELOPERS_DATA = [
   {
-    src: "/member-placeholder.png",
+    src: "/serjay.jpeg",
     name: "Serjay Antsibor",
     role: "Full-Stack Developer",
     socials: [{ platform: "linkedin", url: "https://www.linkedin.com/" }],
   },
   {
-    src: "/member-placeholder.png",
+    src: "/pavlo.jpeg",
     name: "Pavlo Bairamkulov",
     role: "Full-Stack Developer",
     socials: [{ platform: "linkedin", url: "https://www.linkedin.com/" }],

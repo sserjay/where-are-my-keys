@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 
 export default function Members() {
   return (
-    <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+    <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {CAST_DATA.map((item, index) => (
         <motion.div
           key={item.name}

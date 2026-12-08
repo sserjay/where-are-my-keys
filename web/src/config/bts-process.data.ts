@@ -1,14 +1,14 @@
 export const PROCESS_DATA = [
   {
-    heading: "The idea",
-    body: "A domestic comedy built around the mystery of a forgotten key — and the little details that make a house feel alive.",
+    heading: "The Idea",
+    body: "How a tiny story about lost keys and a hidden house spirit turned from a simple script into a short film.",
   },
   {
-    heading: "The Domovyk",
-    body: "In Slavic folklore, the Domovyk is a home's unseen guardian: a spirit who protects the family and their home.",
+    heading: "The Puppet",
+    body: "Building and bringing the Domovyk to life as a real, physical puppet on set using old-school camera tricks.",
   },
   {
-    heading: "Production",
-    body: "A small, close-knit team brought the story to the screen through careful visual choices and a playful point of view.",
+    heading: "On the Set",
+    body: "Filming inside a small, cozy cottage and capturing natural moments with the cast and crew.",
   },
 ];

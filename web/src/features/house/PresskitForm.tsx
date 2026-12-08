@@ -13,7 +13,7 @@ interface Props {
   onClose: () => void;
 }
 
-const GOOGLE_DRIVE_FILE_ID = "1Jd-ApvHVAijGO99MvGav1pEajJGKEVux";
+const GOOGLE_DRIVE_FILE_ID = "1QeTX47lg6YAc3JGiXUVZ0Rr2cP9XXzuo";
 
 export default function PresskitForm({ onClose }: Props) {
   const router = useRouter();

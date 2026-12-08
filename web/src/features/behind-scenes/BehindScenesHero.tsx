@@ -20,7 +20,7 @@ export default function BehindScenesHero() {
           preload="metadata"
           playsInline
           className="absolute inset-0 h-full w-full object-cover"
-          poster="/bts-2.jpeg"
+          poster="/bts-1.jpeg"
         >
           <source src="/bts-video.mp4" type="video/mp4" />
         </video>

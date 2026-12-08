@@ -23,7 +23,7 @@ export default function ProductionStill() {
         {/* Tall portrait / detail still */}
         <div className="relative aspect-4/5 overflow-hidden rounded-xl border border-border bg-card sm:col-span-4 sm:aspect-auto sm:h-105">
           <Image
-            src="/bts-5.jpg" // Puppet close-up or practical effects detail
+            src="/bts-10.jpg" // Puppet close-up or practical effects detail
             alt="Behind the scenes puppet adjustments on the Domovyk"
             fill
             sizes="(max-width: 640px) 100vw, 33vw"
@@ -34,7 +34,7 @@ export default function ProductionStill() {
         {/* Bottom left medium-wide still */}
         <div className="relative aspect-3/2 overflow-hidden rounded-xl border border-border bg-card sm:col-span-5 sm:aspect-auto sm:h-70">
           <Image
-            src="/bts-2.jpg" // Lighting or camera setup
+            src="/bts-11.jpg" // Lighting or camera setup
             alt="Camera crew adjusting low-light angles near the hearth"
             fill
             sizes="(max-width: 640px) 100vw, 42vw"

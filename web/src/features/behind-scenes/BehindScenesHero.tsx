@@ -16,11 +16,14 @@ export default function BehindScenesHero() {
     >
       <div className="relative aspect-[1.55] w-full overflow-hidden rounded-xl border border-border bg-black shadow-sm">
         <video
+          autoPlay
+          muted
+          loop
+          playsInline
           controls
           preload="metadata"
-          playsInline
-          className="absolute inset-0 h-full w-full object-cover"
           poster="/bts-1.jpeg"
+          className="absolute inset-0 h-full w-full object-cover"
         >
           <source src="/bts-video.mp4" type="video/mp4" />
         </video>

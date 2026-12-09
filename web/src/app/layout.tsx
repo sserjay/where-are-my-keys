@@ -31,6 +31,25 @@ export const metadata: Metadata = {
   description:
     "Discover Where Are My Keys? Explore the movie, meet the cast, go behind the scenes, and uncover the story.",
 
+  keywords: [
+    // Primary keywords
+    "Where are my keys",
+    "Short film",
+    "Slavic folklore",
+    "Domovyk",
+    "Mystery movie",
+    "Comedy movie",
+
+    // Secondary & long-tail keywords
+    "Independent student film London",
+    "Official movie release",
+    "Behind-the-scenes filmmaking",
+    "House spirit folklore",
+    "Best student films 2026",
+    "Slavic mythology in modern film",
+    "Comedy short film festival",
+  ],
+
   verification: {
     google: "dLNeTPtdHtonsLWVmHIMMj8JHUfrAywz73mu9c5vrQ0",
   },
@@ -60,7 +79,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body>
         {children}
-        <Toaster position="top-center" />
+        <Toaster richColors position="top-center" />
       </body>
     </html>
   );

@@ -20,7 +20,7 @@ export default function Header() {
       className="fixed inset-x-0 top-0 z-50 bg-primary-foreground/80 border-b border-border backdrop-blur-md"
     >
       <Container>
-        <div className="h-20 flex items-center justify-between gap-8">
+        <div className="h-16 flex items-center justify-between gap-8">
           <Logo />
           <Navbar />
           <Button size="lg" className="hidden lg:flex" asChild>

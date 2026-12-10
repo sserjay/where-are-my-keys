@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import GameControls from "./GameControls";
 import GameField from "./GameField";
 import GameModal from "./GameModal";
+import PresskitForm from "./PresskitForm";
 
 const OBJECTS = [
   "KeyRound",
@@ -61,6 +62,32 @@ export default function GameWrapper() {
             onFind={findObject}
             isSearching={started}
           />
+
+          <div className="max-w-xl mx-auto flex flex-col items-center justify-between gap-3 text-center">
+            <h3 className="text-3xl font-semibold">
+              Already know what you&apos;re looking for?
+            </h3>
+            <p className="text-muted-foreground leading-relaxed">
+              Skip the search and jump straight into creating your request. You
+              can add all the details manually.
+            </p>
+            <Button
+              size="lg"
+              className="max-w-xs w-full cursor-pointer"
+              onClick={() => setShowModal(true)}
+            >
+              Download EPK
+            </Button>
+          </div>
+
+          {showModal && (
+            <GameModal
+              onClose={() => {
+                setShowModal(false);
+                stopSearch();
+              }}
+            />
+          )}
         </>
       ) : (
         <>

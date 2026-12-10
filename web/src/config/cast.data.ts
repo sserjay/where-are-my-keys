@@ -1,5 +1,17 @@
 export const CAST_DATA = [
   {
+    src: "/alexandre.jpeg",
+    name: "Alexandre Gama",
+    role: "Actor (Domovyk)",
+    socials: [{ platform: "linkedin", url: "https://www.linkedin.com/" }],
+  },
+  {
+    src: "/max.jpeg",
+    name: "Maksym Harazha",
+    role: "Actor (Owner)",
+    socials: [{ platform: "linkedin", url: "https://www.linkedin.com/" }],
+  },
+  {
     src: "/mariana.jpeg",
     name: "Mariana Leninets",
     role: "Director",
@@ -21,18 +33,6 @@ export const CAST_DATA = [
     src: "/reuban.jpeg",
     name: "Reuben Mbala",
     role: "DoP",
-    socials: [{ platform: "linkedin", url: "https://www.linkedin.com/" }],
-  },
-  {
-    src: "/alexandre.jpeg",
-    name: "Alexandre Gama",
-    role: "Actor (Domovyk)",
-    socials: [{ platform: "linkedin", url: "https://www.linkedin.com/" }],
-  },
-  {
-    src: "/max.jpeg",
-    name: "Maksym Harazha",
-    role: "Actor (Owner)",
     socials: [{ platform: "linkedin", url: "https://www.linkedin.com/" }],
   },
 ];

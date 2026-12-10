@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import GameControls from "./GameControls";
 import GameField from "./GameField";
 import GameModal from "./GameModal";
-import PresskitForm from "./PresskitForm";
 
 const OBJECTS = [
   "KeyRound",
